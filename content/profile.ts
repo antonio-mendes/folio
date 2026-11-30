@@ -105,7 +105,10 @@ export const profile = {
     "data visualization",
   ],
   certifications: ["Participant, Lisbon Machine Learning School (LxMLS)"],
+  // Talks and events, newest first. `role` is shown for events; `place` is optional.
   talks: [
+    { title: "Solana x402 Hackathon", role: "Judge", when: "2025" },
+    { title: "DuneCon", role: "Host", context: "Dune", when: "2023" },
     {
       title: "Decoding of EVM Smart Contracts 101",
       place: "Kyiv",
@@ -130,10 +133,5 @@ export const profile = {
       when: "2020–2021",
       context: "Adjust",
     },
-  ],
-  // Not talks, but worth listing next to them.
-  events: [
-    { role: "Judge", title: "Solana x402 Hackathon", when: "2025" },
-    { role: "Host", title: "DuneCon", when: "2023" },
   ],
 } as const;
