@@ -48,8 +48,16 @@ export const profile = {
       summary: "Pricing analysis, dashboards and A/B tests for consumer credit.",
     },
   ],
-  // Side projects. `summary`, `period` and `logo` are optional.
+  // Side projects, newest first. `summary`, `period` and `logo` are optional.
   projects: [
+    {
+      name: "onion-themes",
+      url: "https://github.com/antonio-mendes/onion-themes",
+      period: "2026",
+      summary:
+        "Four generative terrain themes for Onion OS on the Miyoo Mini: Landform, in ordered dither, and Keep, in isometric blocks. One Python script generates each theme's icons, screens, sounds and charging animation.",
+      logo: "onionThemes",
+    },
     {
       name: "olhamisto.pt",
       url: "https://olhamisto.pt",
@@ -65,14 +73,6 @@ export const profile = {
       period: "2012 – unfinished",
       summary: "Beatmaking.",
       logo: "men10",
-    },
-    {
-      name: "onion-themes",
-      url: "https://github.com/antonio-mendes/onion-themes",
-      period: "2026",
-      summary:
-        "Four generative terrain themes for Onion OS on the Miyoo Mini: Landform, in ordered dither, and Keep, in isometric blocks. One Python script generates each theme's icons, screens, sounds and charging animation.",
-      logo: "onionThemes",
     },
   ],
   education: [
