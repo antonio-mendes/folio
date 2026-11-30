@@ -14,36 +14,37 @@ export const profile = {
     { label: "GitHub", href: "https://github.com/antonio-mendes" },
     { label: "X", href: "https://x.com/antonio_smendes" },
     { label: "LinkedIn", href: "https://www.linkedin.com/in/antoniosmendes/" },
+    { label: "ORCID", href: "https://orcid.org/0009-0003-7301-2555" },
   ],
   experience: [
     {
       company: "Phantom",
       url: "https://phantom.com",
       role: "Senior Data Scientist",
-      period: "2024 – now",
+      period: "Apr 2024 – now",
       summary:
         "Product analytics for onboarding, multichain expansion, Social and stablecoins, and the dbt models behind company-wide dashboards.",
     },
     {
       company: "Dune",
       url: "https://dune.com",
-      role: "Senior Data Scientist",
-      period: "2022 – 2024",
+      role: "Software Engineer & Data Scientist",
+      period: "Sep 2021 – Apr 2024",
       summary:
-        "Shipped DuneAI Text-to-SQL and maintained Spellbook, Dune's open-source dbt project, through the DuneSQL migration.",
+        "Joined as a data scientist and moved into software engineering. Shipped DuneAI Text-to-SQL and maintained Spellbook, Dune's open-source dbt project, through the DuneSQL migration.",
     },
     {
       company: "Adjust",
       url: "https://www.adjust.com",
       role: "Fraud Data Science Team Lead",
-      period: "2020 – 2021",
+      period: "Jul 2017 – Jul 2021",
       summary:
-        "Led the fraud data science team. Our models prevented hundreds of millions in fraudulent spend.",
+        "Joined as a junior data scientist, moved into fraud data science and went on to lead the fraud data science team. Our models prevented hundreds of millions in fraudulent spend.",
     },
     {
       company: "BNP Paribas Personal Finance",
       role: "Junior Data Scientist",
-      period: "2016 – 2017",
+      period: "Jan 2016 – Jun 2017",
       summary: "Pricing analysis, dashboards and A/B tests for consumer credit.",
     },
   ],
@@ -103,7 +104,7 @@ export const profile = {
     "machine learning",
     "data visualization",
   ],
-  certifications: ["Lisbon Machine Learning School (Google)"],
+  certifications: ["Participant, Lisbon Machine Learning School (LxMLS)"],
   talks: [
     {
       title: "Decoding of EVM Smart Contracts 101",
