@@ -1,12 +1,14 @@
 import Link from "next/link";
 import { profile } from "../../content/profile";
 
-const links = [
+const links: readonly { href: string; label: string; wideOnly?: boolean }[] = [
   { href: "/#work", label: "Work" },
   { href: "/#projects", label: "Projects" },
+  // Hidden on phones, where five links overflow the header.
+  { href: "/#publications", label: "Publications", wideOnly: true },
   { href: "/#talks", label: "Talks" },
   { href: "/#education", label: "Education" },
-] as const;
+];
 
 export function SiteHeader() {
   return (
@@ -20,7 +22,7 @@ export function SiteHeader() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-[13px] text-muted-foreground transition-colors hover:text-foreground sm:text-sm"
+              className={`${link.wideOnly ? "hidden sm:inline " : ""}text-[13px] text-muted-foreground transition-colors hover:text-foreground sm:text-sm`}
             >
               {link.label}
             </Link>
