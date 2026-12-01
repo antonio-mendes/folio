@@ -216,6 +216,28 @@
   }
 }
 
+/* Leaking vault: a coin drops through three positions, one step every 400ms. */
+.leaking-vault .vault-coin {
+  animation: vault-drip 1.2s step-end infinite;
+}
+
+.leaking-vault .vault-coin-2 {
+  animation-delay: 0.4s;
+}
+
+.leaking-vault .vault-coin-3 {
+  animation-delay: 0.8s;
+}
+
+@keyframes vault-drip {
+  0% {
+    opacity: 1;
+  }
+  33% {
+    opacity: 0;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-fade-up {
     animation: none;
@@ -227,7 +249,8 @@
   .olhamisto-eye .eye-pupil,
   .men10-nod,
   .onion-handheld .onion-screen,
-  .onion-handheld .onion-press {
+  .onion-handheld .onion-press,
+  .leaking-vault .vault-coin {
     animation: none;
   }
 

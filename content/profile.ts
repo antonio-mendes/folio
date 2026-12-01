@@ -105,6 +105,17 @@ export const profile = {
     "data visualization",
   ],
   certifications: ["Participant, Lisbon Machine Learning School (LxMLS)"],
+  // Papers, newest first. `context` is the venue or series; `logo` is optional.
+  publications: [
+    {
+      title: "Do Holders React to Cyberattack News? Short-run Evidence on Cryptoasset Custody",
+      url: "https://doi.org/10.2139/ssrn.7732759",
+      context: "SSRN preprint",
+      when: "2026",
+      // Key into the logo components in src/components/sections/publications.tsx.
+      logo: "leakingVault",
+    },
+  ],
   // Talks and events, newest first. `role` is shown for events; `place` is optional.
   talks: [
     { title: "Solana x402 Hackathon", role: "Judge", when: "2025" },
